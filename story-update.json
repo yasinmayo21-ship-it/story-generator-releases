@@ -1,8 +1,9 @@
 {
-  "latestVersion": "1.0",
-  "latestVersionCode": 1,
-  "minimumVersionCode": 1,
-  "forceUpdate": false,
-  "downloadUrl": "https://github.com/yasinmayo21-ship-it/story-generator-releases/releases/download/v1.0/AI-Story-Generator.apk",
-  "releaseNotes": "First release of AI Story Generator. Create stories with AI."
+  "latestVersion": "1.1",
+  "latestVersionCode": 2,
+  "minSupportedVersionCode": 2,
+  "minimumVersionCode": 2,
+  "forceUpdate": true,
+  "downloadUrl": "https://github.com/yasinmayo21-ship-it/story-generator-releases/releases/download/v1.1/AI-Story-Generator.apk",
+  "releaseNotes": "Version 1.1 is required. Fixes the HTTP 503 error and improves story generation reliability."
 }
